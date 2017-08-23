@@ -11,4 +11,4 @@ This Wiki will be used for development/operation of the project
 * [Ready for Review](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20label%3A%22Status-ready%20for%20review%22%20)
 * [Needs Proposal](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20label%3A%22Status-Needs%20proposal%22%20)
 * [Approved](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20label%3A%22Status-Approved%22%20)
-* [V1 Items](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20milestone%3Av1)
+* [V1 Items](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20milestone%3Av1.0-beta)
