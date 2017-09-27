@@ -21,7 +21,7 @@ Many of these changes do have back-compat support in existing renderers, but as 
 
 |Platform|Install|Build|Docs|
 |---|---|---|---|
-| HTML Client | [![npm install](https://img.shields.io/npm/v/adaptivecards.svg)](https://www.npmjs.com/package/adaptivecards) | [Source](https://github.com/Microsoft/AdaptiveCards/tree/master/source/html)| [Docs](https://docs.microsoft.com/en-us/adaptive-cards/display/libraries/html) |
+| HTML Client | [![npm install](https://img.shields.io/npm/v/adaptivecards.svg)](https://www.npmjs.com/package/adaptivecards) | [Source](https://github.com/Microsoft/AdaptiveCards/tree/master/source/html)| [Docs](https://docs.microsoft.com/en-us/adaptive-cards/display/libraries/htmlclient) |
 | .NET Model | [![Nuget install](https://img.shields.io/nuget/vpre/AdaptiveCards.svg)](https://www.nuget.org/packages/AdaptiveCards) | [Source](https://github.com/Microsoft/AdaptiveCards/tree/master/source/dotnet)| [Docs](https://docs.microsoft.com/en-us/adaptive-cards/create/libraries/net) |
 | .NET WPF | [![Nuget install](https://img.shields.io/nuget/vpre/AdaptiveCards.Wpf.svg)](https://www.nuget.org/packages/AdaptiveCards.Wpf) | [Source](https://github.com/Microsoft/AdaptiveCards/tree/master/source/dotnet)| [Docs](https://docs.microsoft.com/en-us/adaptive-cards/display/libraries/wpf) |
 | .NET HTML | [![Nuget install](https://img.shields.io/nuget/vpre/AdaptiveCards.Html.svg)](https://www.nuget.org/packages/AdaptiveCards.Html) | [Source](https://github.com/Microsoft/AdaptiveCards/tree/master/source/dotnet) | [Docs](https://docs.microsoft.com/en-us/adaptive-cards/display/libraries/wpf)
