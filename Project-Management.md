@@ -1,6 +1,6 @@
 Welcome to the AdaptiveCards wiki!
 
-Users of Adaptive Cards please see http://adaptivecards.io/ for content and documentation
+Users of Adaptive Cards please see https://adaptivecards.io/ for content and documentation
 
 This Wiki will be used for development/operation of the project
 
