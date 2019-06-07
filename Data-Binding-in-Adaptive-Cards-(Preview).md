@@ -45,7 +45,7 @@ Then you can bind to the data within the `body` or `actions` of the card.
 
 ```json
 {
-    "type": "AdaptivCard",
+    "type": "AdaptiveCard",
     "$data": {
         "employee": {
             "name": "Matt",
