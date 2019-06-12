@@ -1,3 +1,3 @@
-**[Home](Home.md)**
+**[Home](Home)**
 
 **[Project Management](Project-Management)**
