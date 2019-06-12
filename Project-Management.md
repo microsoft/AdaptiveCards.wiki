@@ -1,16 +1,20 @@
-Welcome to the AdaptiveCards wiki!
+This section of the wiki provides an overview of our end-to-end project management lifecycle, from customer feedback all the way to shipping features!
 
-Users of Adaptive Cards please see https://adaptivecards.io/ for content and documentation
+There are several distinct stages of the entire process.
 
-This Wiki will be used for development/operation of the project
+# Feedback
+
+![image](https://user-images.githubusercontent.com/13246069/59316431-51063600-8c73-11e9-9c22-263bc0b38490.png)
+
+Feedback from customers comes in continuously from multiple sources. We have meetings with customers, we receive emails from customers, customers post on GitHub or StackOverflow, etc...
+
+We aggregate all of this feedback into **productboard**. Our productboard is a private tool not open to the public (since meeting notes and feedback from customers may have private data). We link this feedback up within productboard so that we can always view how many requests a feature has.
+
+![image](https://cdn-images-1.medium.com/max/1750/1*r7g_SU6SyBF4q0SoOiIROQ.gif)
+
+![image](https://user-images.githubusercontent.com/13246069/59316510-c40fac80-8c73-11e9-846d-5fba37d87a0c.png)
 
 
-## Schema Progress
+# Planning and shipping a release
 
-* [All Schema items](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema)
-* [Ready for Review](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20label%3A%22Status-ready%20for%20review%22%20)
-* [Needs Proposal](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20label%3A%22Status-Needs%20proposal%22%20)
-* [Approved](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20label%3A%22Status-Approved%22%20)
-* [v1.0](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20milestone%3Av1.0-beta)
-* [v1.1 Items](https://github.com/Microsoft/AdaptiveCards/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea-schema%20milestone%3Av1.1)
-* [Stale items](https://github.com/Microsoft/AdaptiveCards/issues?q=is%3Aissue+is%3Aopen+label%3Aarea-schema+sort%3Aupdated-asc)
+While the feedback stage happens continuously (including during the planning stage), planning and shipping happens in more of a waterfall sequence.
