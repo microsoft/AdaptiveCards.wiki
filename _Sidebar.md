@@ -2,4 +2,5 @@
 
 **[Project Management](Project-Management)**
 
-* **[Proposals](Proposal-process)**
+* **[Proposals](Proposals)**
+* **[Specs](Specs)**
