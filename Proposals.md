@@ -1,6 +1,4 @@
-# Proposal process
-
-## Stage 1: Write a proposal
+# Stage 1: Write a proposal
 
 Once a request is pushed from productboard into GitHub (creating an issue), the issue needs to be updated to contain a proposal.
 
@@ -42,12 +40,12 @@ Describe the burden hosts have when we introduce this feature. For example, are 
 If there's multiple proposals for accomplishing this request, simply include them both.
 
 
-## Stage 2: Submit proposal for review
+# Stage 2: Submit proposal for review
 
 TBD
 
 
-## Stage 3: Proposal review
+# Stage 3: Proposal review
 
 When we open a proposal for review, we'll post it in the [proposal reviews issue](https://github.com/Microsoft/AdaptiveCards/issues/1927). Anyone interested in contributing to reviews should subscribe to this issue.
 
