@@ -50,7 +50,7 @@ Either the PMs or devs can start writing proposals for the requests in GitHub. T
 
 ## Review finished proposals
 
-Once a proposal is finished, it's ready to review. The reviewing team will include PM and dev and any key stakeholders in the feature. The review is meant to cover the feature at a high level, deciding whether this is indeed the right direction to continue.
+Once a proposal is finished, it's ready to review. The reviewing team will include PM and dev and any key stakeholders in the feature. The review is meant to cover the feature at a high level, deciding whether this is indeed the right direction to continue. Maybe we should add on to an existing control rather than creating a new one? Maybe we need a new property for a use case? The rough schema is relevant here, but not expected to be final.
 
 
 ## Write schema spec
