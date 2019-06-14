@@ -66,3 +66,17 @@ We keep the pull request open until all platforms have implemented it, and then 
 | Dev codes up feature, then we change the spec and dev needs to re-update their code | Easy (keep track of commit implemented, can see diff) |
 | We pull a feature from a release after devs have coded it up | Hard for PM, easy for dev |
 | We pull an already-spec-approved feature that hasn't been coded up | Easy |
+
+
+## Merge pull requests only once feature is fully coded everywhere + tooling
+
+In addition to the previous, we add tooling so you can also see a preview of the schema changes WITH the other approved schemas
+
+| Scenario | Easiness |
+|--|--|
+| Devs need to see what properties to add when implementing feature | Easy |
+| PM/dev needs to review the proposed property additions to the schema | Easy |
+| Feature's properties needs to be added to public schema docs | Easy |
+| Dev codes up feature, then we change the spec and dev needs to re-update their code | Easy (keep track of commit implemented, can see diff) |
+| We pull a feature from a release after devs have coded it up | Hard for PM, easy for dev |
+| We pull an already-spec-approved feature that hasn't been coded up | Easy |
