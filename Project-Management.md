@@ -41,8 +41,6 @@ Using the GitHub integration of productboard, PMs push the request to GitHub, wh
 
 ![image](https://user-images.githubusercontent.com/13246069/59529184-2c89a400-8e95-11e9-9d8e-e6684644559e.png)
 
-![image](https://user-images.githubusercontent.com/13246069/59529259-65c21400-8e95-11e9-9454-b848bd5d25d7.png)
-
 ## Start writing proposal
 
 Either the PMs or devs can start writing proposals for the requests in GitHub. The proposal is meant to be a high level description of how we think we'll solve the problem. It's not a full spec just yet, but it should paint a broad picture. Edit the issue, replace it with the proposal template, and fill out the template.
