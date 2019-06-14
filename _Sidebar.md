@@ -4,3 +4,4 @@
 
 * **[Proposals](Proposals)**
 * **[Specs](Specs)**
+  * **[Reasoning](Specing-process-reasoning)**
