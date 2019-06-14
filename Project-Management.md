@@ -34,3 +34,54 @@ While the feedback stage happens continuously (including during the planning sta
 | Dev | <img src="https://user-images.githubusercontent.com/13246069/59316822-346afd80-8c75-11e9-8266-6e8910f432ea.png" width="40"/> | 💻 **Code the feature!** |
 | Dev/PM | <img src="https://user-images.githubusercontent.com/13246069/59316822-346afd80-8c75-11e9-8266-6e8910f432ea.png" width="40"/> | 🚀 **Release the release** |
 | PM | <img src="https://user-images.githubusercontent.com/13246069/59316693-9bd47d80-8c74-11e9-82c6-664c9c996c5f.png" width="40"/> | 😍 **Notify customers**. Tell the customers that asked for these features that they shipped! |
+
+## Push the request to GitHub
+
+Using the GitHub integration of productboard, PMs push the request to GitHub, which creates an issue for the request.
+
+![image](https://user-images.githubusercontent.com/13246069/59529184-2c89a400-8e95-11e9-9d8e-e6684644559e.png)
+
+![image](https://user-images.githubusercontent.com/13246069/59529259-65c21400-8e95-11e9-9454-b848bd5d25d7.png)
+
+## Start writing proposal
+
+Either the PMs or devs can start writing proposals for the requests in GitHub. The proposal is meant to be a high level description of how we think we'll solve the problem. It's not a full spec just yet, but it should paint a broad picture. Edit the issue, replace it with the proposal template, and fill out the template.
+
+![WriteProposal](https://user-images.githubusercontent.com/13246069/59529396-c7827e00-8e95-11e9-92fd-b06255ec77fe.gif)
+
+
+## Review finished proposals
+
+Once a proposal is finished, it's ready to review. The reviewing team will include PM and dev and any key stakeholders in the feature. The review is meant to cover the feature at a high level, deciding whether this is indeed the right direction to continue.
+
+
+## Write schema spec
+
+The PM (or dev) starts writing the schema spec, contained in the `specs` folder.
+
+The properties table in these specs is auto-generated from the schema, so the first step is updating the schema.
+
+### 1. Clone the repo and create a branch for your feature.
+
+### 2. Update the schema with the new properties/elements
+
+In `schemas\src`, add your new properties/elements to the schema
+
+![UpdateSchema](https://user-images.githubusercontent.com/13246069/59529888-0fee6b80-8e97-11e9-8925-d29264c57b4d.gif)
+
+
+### 3. Generate the updated spec
+
+If you followed the setup instructions, simply save the file and the spec will be updated! Add any necessary rendering details to the spec.
+
+![UpdatedSpec](https://user-images.githubusercontent.com/13246069/59530207-e2ee8880-8e97-11e9-8957-de92911c2935.gif)
+
+
+## Review spec
+
+Submit a pull request for your updated spec/schema.
+
+
+## Spec approved!
+
+Once approved, the spec changes will be merged into master. The CI site will show the current schema in the schema explorer!
