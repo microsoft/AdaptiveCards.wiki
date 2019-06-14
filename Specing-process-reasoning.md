@@ -80,3 +80,25 @@ In addition to the previous, we add tooling so you can also see a preview of the
 | Dev codes up feature, then we change the spec and dev needs to re-update their code | Easy (keep track of commit implemented, can see diff) |
 | We pull a feature from a release after devs have coded it up | Hard for PM, easy for dev |
 | We pull an already-spec-approved feature that hasn't been coded up | Easy |
+
+
+### Devs need to see what properties to add when implementing feature
+
+Dev opens the pull request for the feature and sees all the properties added. Straightforward and very clear.
+
+
+### PM/dev needs to review the proposed property additions to the schema
+
+They open the pull request and review the properties added. They can also open the pull request on the auto-generated repo that has all approved schemas in it to view the intersection of all features.
+
+
+### Feature's properties needs to be added to public schema docs
+
+Nothing to do! Schema is already updated :)
+
+
+### Dev codes up feature, then we change the spec and dev needs to re-update their code
+
+If ALL platforms already implemented the feature, we would have merged the PR, so we would start a new PR and leave it open till the end. But then it does make it difficult to view the feature itself cohesively.
+
+If only one platform already implemented the feature, the PR would still be open, so we would update the PR itself. Each platform tracks the PR number and commit of that PR so they can know if they go outdated?
