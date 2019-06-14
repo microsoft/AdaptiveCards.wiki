@@ -79,16 +79,33 @@ If you followed the setup instructions, simply save the file and the spec will b
 
 ## Review spec
 
-Submit a pull request for your updated spec/schema.
+Submit a pull request for your updated spec/schema. The proposed schema in the proposal becomes outdated and should be replaced with a link to the PR.
 
 ![image](https://user-images.githubusercontent.com/13246069/59530515-a8392000-8e98-11e9-8d25-62d40d550517.png)
 
 
 ## Spec approved!
 
-Once approved, the spec changes will be merged into master. The CI site will show the current schema in the schema explorer!
+Once approved, we tag the PR as approved. We do NOT merge to master until the feature has been implemented on all platforms.
 
 
 ## Code the feature!
 
-Devs start coding. How do they get a view of what properties to change?
+Devs start coding the feature. They open the issue, which has a link to the open schema PR, which shows them exactly the additions and what properties to add!
+
+![image](https://user-images.githubusercontent.com/13246069/59530515-a8392000-8e98-11e9-8d25-62d40d550517.png)
+
+
+## Whoops, renames...
+
+Inevitably, we decide to rename some of the properties. Platforms that already implemented it should reference what commit of the PR they implemented from, so that they can easily see the diff of the new changes and know what they need to update.
+
+
+## Feature implemented!
+
+Once all platforms have implemented the feature, we merge the schema PR into master.
+
+
+## Whoops, renames...
+
+Inevitably, we decide to rename some of the properties. We open a new PR, review/approve it, and leave the PR open while all platforms implement the changes, then merge the PR.
