@@ -81,7 +81,14 @@ If you followed the setup instructions, simply save the file and the spec will b
 
 Submit a pull request for your updated spec/schema.
 
+![image](https://user-images.githubusercontent.com/13246069/59530515-a8392000-8e98-11e9-8d25-62d40d550517.png)
+
 
 ## Spec approved!
 
 Once approved, the spec changes will be merged into master. The CI site will show the current schema in the schema explorer!
+
+
+## Code the feature!
+
+Devs start coding. How do they get a view of what properties to change?
