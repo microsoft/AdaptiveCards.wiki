@@ -9,13 +9,13 @@ Update the body of the issue to contain the following rough details, like...
 Brief summary of the proposed solution
 
 
+# Requirements
+Bulleted list of requirements from customers. What functionality do they need?
+
+
 # Spec/schema
 
 After the proposal process, update this with a link to the spec PR.
-
-
-# Requirements
-Bulleted list of requirements from customers. What functionality do they need?
 
 
 # Proposed changes
