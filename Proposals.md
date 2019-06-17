@@ -9,16 +9,17 @@ Update the body of the issue to contain the following rough details, like...
 Brief summary of the proposed solution
 
 
+# Spec/schema
+
+After the proposal process, update this with a link to the spec PR.
+
+
 # Requirements
 Bulleted list of requirements from customers. What functionality do they need?
 
 
-# Proposal schema
-**New** property on `Action`. Note that this schema isn't final.
-
-Property | Type | Required | Description
----|---|---|---
-Style | enum [default, emphasized, destructive] | false | Applies a style to an Action to indicate to intent
+# Proposed changes
+**New** `icon` property on `Action`. Note that these are just high level proposals for review purposes. Final changes will be documented in the spec.
 
 
 # Example
