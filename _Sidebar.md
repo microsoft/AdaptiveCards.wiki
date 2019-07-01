@@ -5,4 +5,4 @@
 * **[Proposals](Proposals)**
 * **[Specs](Specs)**
   * **[Reasoning](Specing-process-reasoning)**
-* **[Dev Design Notes](Dev Design Notes)**
+  * **[Dev Design Notes](Dev Design Notes)**
