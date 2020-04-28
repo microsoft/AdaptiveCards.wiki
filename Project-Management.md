@@ -96,14 +96,9 @@ Devs start coding the feature. They open the issue, which has a link to the open
 
 ## Whoops, renames...
 
-Inevitably, we decide to rename some of the properties. Platforms that already implemented it should reference what commit of the PR they implemented from, so that they can easily see the diff of the new changes and know what they need to update.
+Inevitably, we decide to rename some of the properties. We open a new PR, review/approve it, and leave the PR open while all platforms implement the changes, then merge the PR. Platforms that already implemented it should reference what commit of the PR they implemented from, so that they can easily see the diff of the new changes and know what they need to update.
 
 
 ## Feature implemented!
 
 Once all platforms have implemented the feature, we merge the schema PR into master.
-
-
-## Whoops, renames...
-
-Inevitably, we decide to rename some of the properties. We open a new PR, review/approve it, and leave the PR open while all platforms implement the changes, then merge the PR.
