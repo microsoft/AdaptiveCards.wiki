@@ -95,11 +95,13 @@ defaultThemeConfig = {
     },
     radioButton: {
         width: 28,
-        height: 28
+        height: 28,
+        tintColor :"#33cccc"
     },
     checkBox: {
         width: 28,
-        height: 28
+        height: 28,
+        tintColor :"#668cff"
     },
     choiceSetTitle: {
         marginLeft: 8,
